@@ -219,6 +219,24 @@ programa {
 			leia(opcao_pagamento)
     }
 
+    funcao exibir_nota_fiscal(){
+
+      limpa()
+			escreva("========================================\n")
+			escreva("🧾 NOTA FISCAL - LOJA VIRTUAL 🧾\n")
+			escreva("========================================\n")
+			escreva("Itens comprados:\n")
+
+
+			escreva("----------------------------------------\n")
+			escreva("Valor total bruto: R$ ", valor_total_bruto, "\n")
+			escreva("Desconto aplicado: R$ ", valor_desconto, "\n")
+			escreva("Valor final a pagar: R$ ", valor_final, "\n")
+			escreva("========================================\n")
+			escreva("Obrigado por comprar conosco!\n")
+		
+    }
+
 	funcao inicio(){
 		// Variáveis de controle de navegação
 		inteiro opcao_menu_principal = -1

@@ -196,6 +196,29 @@ programa {
 
     }
 
+    funcao exibir_menu_principal(){
+
+			escreva("=== BEM-VINDO À NOSSA LOJA VIRTUAL ===\n")
+			escreva("----------------------------------------\n")
+			escreva("MENU PRINCIPAL\n")
+			escreva("1. Ver Produtos e Adicionar ao Carrinho (CREATE)\n")
+			escreva("2. Ver Meus Itens no Carrinho (READ)\n")
+			escreva("3. Alterar Quantidade no Carrinho (UPDATE)\n")
+			escreva("4. Remover Item do Carrinho (DELETE)\n")
+			escreva("0. Finalizar Compra e Ir ao Pagamento\n")
+			escreva("Escolha uma opção: ")
+			leia(opcao_menu_principal)
+
+    }
+
+    funcao exibir_menu_pagamento(){
+      escreva("--- FORMA DE PAGAMENTO ---")
+			escreva("\n1. Pagamento via PIX (10% de desconto)")
+			escreva("\n2. Cartão de Crédito (Valor normal)")
+			escreva("\nEscolha a forma de pagamento: ")
+			leia(opcao_pagamento)
+    }
+
 	funcao inicio(){
 		// Variáveis de controle de navegação
 		inteiro opcao_menu_principal = -1
@@ -224,19 +247,7 @@ programa {
 		enquanto (opcao_menu_principal != 0)
 		{
 			// Limpa a tela a cada iteração para manter o menu organizado
-			limpa()
-
-			escreva("=== BEM-VINDO À NOSSA LOJA VIRTUAL ===\n")
-			escreva("----------------------------------------\n")
-			escreva("MENU PRINCIPAL\n")
-			escreva("1. Ver Produtos e Adicionar ao Carrinho (CREATE)\n")
-			escreva("2. Ver Meus Itens no Carrinho (READ)\n")
-			escreva("3. Alterar Quantidade no Carrinho (UPDATE)\n")
-			escreva("4. Remover Item do Carrinho (DELETE)\n")
-			escreva("0. Finalizar Compra e Ir ao Pagamento\n")
-			escreva("Escolha uma opção: ")
-			leia(opcao_menu_principal)
-
+			exibir_menu_principal()
 			escolha (opcao_menu_principal)
 			{
 				// ====================================================
@@ -290,11 +301,7 @@ programa {
 		limpa()
 		se (valor_total_bruto > 0)
 		{
-			escreva("--- FORMA DE PAGAMENTO ---")
-			escreva("\n1. Pagamento via PIX (10% de desconto)")
-			escreva("\n2. Cartão de Crédito (Valor normal)")
-			escreva("\nEscolha a forma de pagamento: ")
-			leia(opcao_pagamento)
+			exibir_menu_pagamento()
 
 			escolha (opcao_pagamento)
 			{
